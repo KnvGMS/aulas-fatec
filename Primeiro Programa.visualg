@@ -1,0 +1,41 @@
+algoritmo "Primeiro Programa"
+
+var
+  departamento: caractere
+  unidade: caractere
+  curso: caractere
+  terca: logico
+  sexta: logico
+  quinta: logico
+
+
+inicio
+
+  escreval("Qual o seu departamento?")
+  leia(departamento)
+  escreval("Qual a sua unidade?")
+  leia(unidade)
+  escreval("Qual o seu curso?")
+  leia(curso)
+  terca <- departamento = "tecnologia" e unidade = "Suzano" e curso = "logica"
+  quinta <- departamento = "tecnologia" e unidade = "Suzano" e curso = "programação"
+  sexta <- departamento = "tecnologia" e unidade = "Itaquera" e curso = "mobile"
+  
+
+
+  se(terca) entao
+    escreva("aula terça")
+  senao 
+    se(quinta) entao
+      escreva("aula quinta")
+    senao 
+      se(sexta) entao
+      escreva("aula sexta")
+      senao
+        escreva("dia de aula não informado")
+      fimse
+    fimse
+  fimse
+
+
+fimalgoritmo
